@@ -50,3 +50,9 @@ Las intrucciones y normas son básicas:
 
 ### Funcionalidad del juego:😉
 
+
+
+
+
+
+
