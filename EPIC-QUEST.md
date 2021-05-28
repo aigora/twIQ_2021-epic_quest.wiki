@@ -61,6 +61,17 @@ Al jugador se le pedirá pulsar la tecla "enter" para iniciar la primera prueba,
 
 IMAGEN PRIMERA PRUEBA (EDU)
 
+Si se responde una respuesta de forma errónea dará paso a una cara de decepción y un mensaje diciendo "La solución es incorrecta" , además se le quitara una vida al jugador, pero también se le dará la opción de gastar 2 monedas para superar la prueba o de volver a introducir una respuesta. Si este elige la tienda (gastar 2 monedas) , el jugador pasara de prueba, pero si elige introducir otra respuesta el jugador no gastara monedas , pero si falla otra vez la respuesta perderá vidas hasta que se quede sin ellas, haciendo así que aparezca un mensaje de "game over" , pero si acierta la respuesta pasara de prueba con las vidas restantes que le queden
+
+-Imagen de prueba fallida
+
+IMAGEN DE PRUEBA UNO EDU
+
+-Imagen de GAME OVER (cuando se queda sin vidas)
+
+IMAGEN DE UNA VEZ QUE NO TENGAS VIDAS , EL MENSAJE QUE SALE
+
+-Imagen de prueba superada eligiendo la opción de tienda
 
 
 
