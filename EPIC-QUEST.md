@@ -4,7 +4,7 @@
 
 ***
 
-`### "Todo gran jugador, ha de probar grandes juegos"-Javi`
+## `"Todo gran jugador, ha de probar grandes juegos"-Javi`
 
 ![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/logo.png)
 
