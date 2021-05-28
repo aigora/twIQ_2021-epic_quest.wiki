@@ -38,13 +38,13 @@ Antes de poder comenzar la historia al jugador se le dará la opción de leer o 
 
 Las intrucciones y normas son básicas:
 
- -El jugador ha de ir resolviendo una serie de preguntas para avanzar en la historia.
+     -El jugador ha de ir resolviendo una serie de preguntas para avanzar en la historia.
 
- -Se comienza con determinada vida y monedas, según el nivel de dificultad escogido.
+     -Se comienza con determinada vida y monedas, según el nivel de dificultad escogido.
 
- -Las monedas se pueden utilizar para comprar las soluciones a los acertijos, etc.
+     -Las monedas se pueden utilizar para comprar las soluciones a los acertijos, etc.
 
- -No esta permitido hacer trampas, el jugador obtendrá un fichero con sus estadísticas durante el juego.
+     -No esta permitido hacer trampas, el jugador obtendrá un fichero con sus estadísticas durante el juego.
 
 
 Ahora al jugador se le pedirá elegir una de las dos historias lo que implica que el usuario podrá elegir una de las dos aventuras las cuales tienen una trama y pruebas, diferentes además de que el jugador participara con menos vidas y menos monedas (las monedas son un beneficio que se le ofrece al jugador para así saltarse pruebas en las que esta atascado) en la segunda historia lo que hace que esta sea mas difícil.
@@ -89,19 +89,19 @@ IMAGEN DE LOS HACKS
 
 -Hack de inmortalidad.
 
-se le permite al jugador realizar cualquier historia con vidas y monedas infinitas.
+     Se le permite al jugador realizar cualquier historia con vidas y monedas infinitas.
 
 -Hack para saltarse pruebas.
 
-Como bien dice su nombre se le permitirá al jugador saltarse el numero de pruebas que el desee.
+     Como bien dice su nombre se le permitirá al jugador saltarse el numero de pruebas que el desee.
 
 -Ambos hacks.
 
-Este hack le permite al jugador tanto saltarse las pruebas que el desee como tener vidas y monedas infinitas.
+     Este hack le permite al jugador tanto saltarse las pruebas que el desee como tener vidas y monedas infinitas.
 
 -También se le ofrece al jugador el jugar sin ningún hack.
 
-``Si se elige esta opción se felicitará al usuario por jugar honestamente.
+     Si se elige esta opción se felicitará al usuario por jugar honestamente.
 
 
 
