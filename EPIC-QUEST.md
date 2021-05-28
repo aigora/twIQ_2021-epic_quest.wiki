@@ -4,9 +4,9 @@
 
 ***
 
-[Ir a otros](https://github.com/aigora/twIQ_2021-epic_quest/wiki/Otros:)
-
 ## _`"Todo gran jugador, ha de probar grandes juegos"-Javi`_
+
+[Ir a otros](https://github.com/aigora/twIQ_2021-epic_quest/wiki/Otros:)
 
 ![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/logo.png)
 
@@ -98,11 +98,13 @@ IMAGEN PUEBA 1 DE EDU SUPERADA
 
 **Diagrama de flujo:**
 
+
 ![Diagrama de flujo EPIC GUEST](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Diagrama%20de%20flujo.png)
 
 En el diagrama de flujo, se explica el funcionmiento del juego de manera sencilla, primero se se imprime el inicio del juego (funcionalidad básica, pedir datos iniciales), a continuación se imprimen unas normas e intrucciones si se quiere, más adelante comienza el juego, es decir a imprimirse las partes de la historia con su correspondiente pregunta,si está es acertada continua el juego pasando a la siguiente pregunta, sino se rle imponen al jugardor una serie de pensalizaciones,  hasta que no introduzca una respuesta correcta o compre esta y así hasta n preguntas (depende de la historia escogida). Tras superar las n preguntas, se pregunta al usuario si quiere volver a jugar o terminar el programa. Si el usuario responde si (volver a  jugar), le otorgamos la opción de activar o no unos hacks.
 
 
-
+Gracias por llegar hasta aquí.😇
+⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁
 
 
