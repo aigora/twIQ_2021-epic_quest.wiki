@@ -73,7 +73,14 @@ IMAGEN DE UNA VEZ QUE NO TENGAS VIDAS , EL MENSAJE QUE SALE
 
 -Imagen de prueba superada eligiendo la opción de tienda
 
-Si se responde una respuesta de forma
+IMAGEN PRUEBA 1 SUPERADA EDU (MEDIANTE LA OPCION DE TIENDA)
+
+Si se responde una respuesta de forma correcta aparecerá un mensaje que dice "La solución es correcta" y se imprimirán las vidas y monedas restantes del jugador
+
+-Imagen prueba superada
+
+IMAGEN PUEBA 1 DE EDU SUPERADA
+
 
 
 
