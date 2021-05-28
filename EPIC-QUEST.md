@@ -30,7 +30,9 @@ Una vez el usuario inicia el juego le aparecerá un menú en el que se le presen
 
 ![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Captura_inicio.png)
 
+Al usuario se le pedirá pulsar la tecla "enter" para avanzar en el menú, poco después se le pedirá su nombre(El cual llevara su personaje) , lo que esto dará paso a una ventana donde saldrán muchos tipos de personajes variados donde el usuario deberá elegir el que más le convenga , apetezca , o se sienta identificado , esto es a elección del usuario.
 
+IMAGEN PERSONAJES
 
 
 
