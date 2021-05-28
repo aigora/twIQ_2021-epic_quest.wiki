@@ -65,13 +65,15 @@ Si se responde una respuesta de forma errónea dará paso a una cara de decepci�
 
 -Imagen de prueba fallida
 
-IMAGEN DE PRUEBA UNO EDU
+IMAGEN DE PRUEBA UNO EDU FALLIDA
 
 -Imagen de GAME OVER (cuando se queda sin vidas)
 
 IMAGEN DE UNA VEZ QUE NO TENGAS VIDAS , EL MENSAJE QUE SALE
 
 -Imagen de prueba superada eligiendo la opción de tienda
+
+Si se responde una respuesta de forma
 
 
 
