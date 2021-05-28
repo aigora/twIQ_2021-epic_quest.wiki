@@ -105,6 +105,7 @@ En el diagrama de flujo, se explica el funcionmiento del juego de manera sencill
 
 
 Gracias por llegar hasta aquí.😇
+
 ⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁
 
 
