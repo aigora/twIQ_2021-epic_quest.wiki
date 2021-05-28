@@ -1,12 +1,12 @@
 ##  Otros:
 
-* # Video del funcionamiento:
+* ###  Video del funcionamiento:
 
 
-* # Otras ideas que tuvimos antes de hacer la idea de Epic Quest:
+* ### Otras ideas que tuvimos antes de hacer la idea de Epic Quest:
 
 
-* # Intentos de funcionalidades fallidos:
+* ### Intentos de funcionalidades fallidos:
 
 
 
