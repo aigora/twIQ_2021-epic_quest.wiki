@@ -24,9 +24,17 @@ Este es un programa cuya principal funcionalidad es contar una historia (a elecc
 
 ***
 
-### Funcionamiento del juego:😉
+### Descripción del juego:😁
 
 Una vez el usuario inicia el juego le aparecerá un menú en el que se le presenta el titulo del juego donde además aparece un texto dando indicaciones para poder disfrutar mas de la experiencia de juego.
 
 ![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Captura_inicio.png)
+
+
+
+
+
+
+
+### Funcionalidad del juego:😉
 
