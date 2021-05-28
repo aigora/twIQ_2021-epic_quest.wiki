@@ -34,7 +34,7 @@ Una vez el usuario inicia el juego le aparecerá un menú en el que se le presen
 
 Al usuario se le pedirá pulsar la tecla "enter" para avanzar en el menú, poco después se le pedirá su nombre (El cual llevara su personaje) , lo que esto dará paso a una ventana donde saldrán muchos tipos de personajes variados en el que el usuario deberá elegir el que más le convenga , apetezca , o se sienta identificado , esto es a elección del usuario.
 
-IMAGEN PERSONAJES
+![](https://github.com/aigora/twIQ_2021epic_quest/blob/master/Images/Captura_Personajes.png)
 
 Antes de poder comenzar la historia al jugador se le dará la opción de leer o no las instrucciones, si selecciona si se le abrirá una ventana con las instrucciones la cual dice asi.
 
@@ -51,17 +51,16 @@ Antes de poder comenzar la historia al jugador se le dará la opción de leer o 
 
 Ahora al jugador se le pedirá elegir una de las dos historias lo que implica que el usuario podrá elegir una de las dos aventuras las cuales tienen una trama y pruebas, diferentes además de que el jugador participara con menos vidas y menos monedas (las monedas son un beneficio que se le ofrece al jugador para así saltarse pruebas en las que esta atascado) en la segunda historia lo que hace que esta sea mas difícil.
 
-IMAGES ELECCION DE HISTORIA
+![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Captura_Eleccion_Historia.png)
 
 A continuación al jugador le aparecerá una breve introducción dando así paso al prologo lo que inicia la trama y el juego (en este caso hemos elegido la historia nuero 1)
 
-IMAGEN INTRODUCCION
 
-IMAGEN PROLOGO
+![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Captura_prologo.png)
 
 Al jugador se le pedirá pulsar la tecla "enter" para iniciar la primera prueba, antes de cada prueba siempre va a haber un texto continuando la historia e introdeujendo también la prueba dada
 
-IMAGEN PRIMERA PRUEBA (EDU)
+
 
 Si se responde una respuesta de forma errónea dará paso a una cara de decepción y un mensaje diciendo "La solución es incorrecta" , además se le quitara una vida al jugador, pero también se le dará la opción de gastar 2 monedas para superar la prueba o de volver a introducir una respuesta. Si este elige la tienda (gastar 2 monedas) , el jugador pasara de prueba, pero si elige introducir otra respuesta el jugador no gastara monedas , pero si falla otra vez la respuesta perderá vidas hasta que se quede sin ellas, haciendo así que aparezca un mensaje de "game over" , pero si acierta la respuesta pasara de prueba con las vidas restantes que le queden
 
