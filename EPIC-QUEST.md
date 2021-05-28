@@ -16,3 +16,5 @@ EPIC QUEST, es un juego de rol-didáctico estilo Lrofesor-Layton en el que el us
 
 Una vez el usuario inicia el juego le aparecerá un menú en el que se le presenta el titulo del juego donde además aparece un texto dando indicaciones para poder disfrutar mas de la experiencia de juego.
 
+![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Captura_inicio.png)
+
