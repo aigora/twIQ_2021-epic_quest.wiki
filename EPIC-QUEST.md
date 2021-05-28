@@ -18,7 +18,7 @@ En un principio no sabíamos de qué manera orientar esa idea primigenia, ya que
 ### El juego como sistema.
 Este es un programa cuya principal funcionalidad es contar una historia (a elección del usuario) mientras va imponiendo al jugador pequeñas pruebas lógicas durante su avance. Para que esto fuera posible, se han utilizado diversas funcionalidades, tales como gran cantidad de **bucles** para la repetición sistemática de procesos de control como la detección de errores por parte del usuario, entre muchos otros; **estructuras** para la mejor distribución de distintos apartados del programa en pequeños grupos, como pueden ser las respuestas correspondientes a cada pregunta de cada historia; una cantidad considerable de **funciones** con la intención de simplificar ciertos subprocesos muy repetitivos como el sistema de monedas o el de vidas entre otros; y finalmente, la utilización de un sistema de lectura y escritura de **ficheros** con el fin de almacenar grandes cantidades de información requeridas en el programa, siendo un claro ejemplo las historias.
 
-### FUNCIONAMENTO DEL JUEGO
+### Funcionamiento del juego
 
 Una vez el usuario inicia el juego le aparecerá un menú en el que se le presenta el titulo del juego donde además aparece un texto dando indicaciones para poder disfrutar mas de la experiencia de juego.
 
