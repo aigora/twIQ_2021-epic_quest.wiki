@@ -20,7 +20,7 @@
 > Un programa de entrenamiento para la formulación orgánica e inorgánica.
 
 
-*### Intentos de funcionalidades fallidos:
+* ### Intentos de funcionalidades fallidos:
 
 > Creación de una tercera historia (falta de tiempo e imaginación).
 
