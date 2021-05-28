@@ -42,9 +42,22 @@ Las intrucciones y normas son básicas:
 
  -Se comienza con determinada vida y monedas, según el nivel de dificultad escogido.
 
- -Las monedas se pueden utilizar para comprar las soluciones a los acertijos,etc.
+ -Las monedas se pueden utilizar para comprar las soluciones a los acertijos, etc.
 
  -No esta permitido hacer trampas, el jugador obtendrá un fichero con sus estadísticas durante el juego.
+
+
+Ahora al jugador se le pedirá elegir una de las dos historias lo que implica que el usuario podrá elegir una de las dos aventuras las cuales tienen una trama y pruebas, diferentes además de que el jugador participara con menos vidas y menos monedas (las monedas son un beneficio que se le ofrece al jugador para así saltarse pruebas en las que esta atascado) en la segunda historia lo que hace que esta sea mas difícil.
+
+IMAGES ELECCION DE HISTORIA
+
+A continuación al jugador le aparecerá una breve introducción dando así paso al prologo lo que inicia la trama y el juego (en este caso hemos elegido la historia nuero 1)
+
+IMAGEN INTRODUCCION
+
+IMAGEN PROLOGO
+
+
 
 
 
