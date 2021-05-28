@@ -38,15 +38,15 @@ IMAGEN PERSONAJES
 
 Antes de poder comenzar la historia al jugador se le dará la opción de leer o no las instrucciones, si selecciona si se le abrirá una ventana con las instrucciones la cual dice asi.
 
-Las intrucciones y normas son básicas:
+     Las intrucciones y normas son básicas:
 
- -El jugador ha de ir resolviendo una serie de preguntas para avanzar en la historia.
+      -El jugador ha de ir resolviendo una serie de preguntas para avanzar en la historia.
 
- -Se comienza con determinada vida y monedas, según el nivel de dificultad escogido.
+      -Se comienza con determinada vida y monedas, según el nivel de dificultad escogido.
 
- -Las monedas se pueden utilizar para comprar las soluciones a los acertijos, etc.
+      -Las monedas se pueden utilizar para comprar las soluciones a los acertijos, etc.
 
- -No esta permitido hacer trampas, el jugador obtendrá un fichero con sus estadísticas durante el juego.
+      -No esta permitido hacer trampas, el jugador obtendrá un fichero con sus estadísticas durante el juego.
 
 
 Ahora al jugador se le pedirá elegir una de las dos historias lo que implica que el usuario podrá elegir una de las dos aventuras las cuales tienen una trama y pruebas, diferentes además de que el jugador participara con menos vidas y menos monedas (las monedas son un beneficio que se le ofrece al jugador para así saltarse pruebas en las que esta atascado) en la segunda historia lo que hace que esta sea mas difícil.
@@ -83,7 +83,27 @@ Si se responde una respuesta de forma correcta aparecerá un mensaje que dice "L
 
 IMAGEN PUEBA 1 DE EDU SUPERADA
 
+El jugador continuara superando las pruebas mientras que la historia avanza y si consigue superar todas las pruebas teniendo alguna vida restante se le presentara el final del juego, donde se le felicita por conseguir completar la historia. Despues de esto al jugador se le ofrecera jugar de nuevo y si este dice que "no" el juego acabara , pero si responde "si" se le permitira la opcion de poder tener un ventaja extra en cualquiera de la historia que desee jugar.
 
+IMAGEN HACKS
+
+Al jugador se le ofrecen estos hacks que supondran un cambio en la siguiente sesion de juego.
+
+-Hack de inmortalidad
+
+     Se le permitira al jugador tener vidas y monedas infinitas
+
+-Hack para saltarse alguna parte
+
+     Como bien dice el nombre se le permitira al jugador saltarse las partes que el desee
+
+-Ambos hacks
+
+     Este hack permite al jugador tener tanto el hack para saltarse partes como el de las vidas y monedas infinitas
+
+-Ningun hack
+
+     Si se selecciona esta opcion se le felicitara al jugador por volver a iniciar el juegos sin disponer de ninguna ventaja extra
 
 
 
