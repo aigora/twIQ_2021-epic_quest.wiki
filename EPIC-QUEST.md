@@ -4,6 +4,8 @@
 
 ***
 
+[Ir a otros](https://github.com/aigora/twIQ_2021-epic_quest/wiki/Otros:)
+
 ## _`"Todo gran jugador, ha de probar grandes juegos"-Javi`_
 
 ![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/logo.png)
@@ -87,6 +89,8 @@ IMAGEN PUEBA 1 DE EDU SUPERADA
 
 
 
+
+***
 
 ### Funcionalidad del juego:😉
 
