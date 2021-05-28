@@ -3,10 +3,34 @@
 * ###  Video del funcionamiento:
 
 
-* ### Otras ideas que tuvimos antes de hacer la idea de Epic Quest:
+* ### Otras ideas de programa que tuvimos antes de hacer Epic Quest:
+
+> Un programa estilo calculadora de estadística.
+
+> Planteamos un juego estilo Total War basado en una época y adaptado a Dev.
+
+> Un juego Profesor-Layton con preguntas de razonamiento.
+
+> Un tres en raya.
+
+> Un juego parecido a hundir la flota con dibujos en pantalla.
+
+> Un programa que consistiría en cultivar un huerto.
+
+> Un programa de entrenamiento para la formulación orgánica e inorgánica.
 
 
-* ### Intentos de funcionalidades fallidos:
+*### Intentos de funcionalidades fallidos:
 
+> Creación de una tercera historia (falta de tiempo e imaginación).
 
+> Aleatoriedad de las preguntas (no cuadraban algunas preguntas con su historia).
+
+> Registro previo con usuario y contraseña (nos pareció que no servía para mucho).
+
+> Cargar una imagen (no nos dejaba).
+
+> Crear otro juego paralelo relacionado (mucho más trabajo).
+
+> Jugar al juego en múltiples pantallas, modificando un fichero y escribiendo en el .exe (Varios errores tras la implementación del programa).
 
