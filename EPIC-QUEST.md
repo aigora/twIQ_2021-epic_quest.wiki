@@ -36,15 +36,15 @@ IMAGEN PERSONAJES
 
 Antes de poder comenzar la historia al jugador se le dará la opción de leer o no las instrucciones, si selecciona si se le abrirá una ventana con las instrucciones la cual dice asi.
 
-Las intrucciones y normas son básicas:
+     Las intrucciones y normas son básicas:
 
-     -El jugador ha de ir resolviendo una serie de preguntas para avanzar en la historia.
+       -El jugador ha de ir resolviendo una serie de preguntas para avanzar en la historia.
 
-     -Se comienza con determinada vida y monedas, según el nivel de dificultad escogido.
+       -Se comienza con determinada vida y monedas, según el nivel de dificultad escogido.
 
-     -Las monedas se pueden utilizar para comprar las soluciones a los acertijos, etc.
+       -Las monedas se pueden utilizar para comprar las soluciones a los acertijos, etc.
 
-     -No esta permitido hacer trampas, el jugador obtendrá un fichero con sus estadísticas durante el juego.
+       -No esta permitido hacer trampas, el jugador obtendrá un fichero con sus estadísticas durante el juego.
 
 
 Ahora al jugador se le pedirá elegir una de las dos historias lo que implica que el usuario podrá elegir una de las dos aventuras las cuales tienen una trama y pruebas, diferentes además de que el jugador participara con menos vidas y menos monedas (las monedas son un beneficio que se le ofrece al jugador para así saltarse pruebas en las que esta atascado) en la segunda historia lo que hace que esta sea mas difícil.
