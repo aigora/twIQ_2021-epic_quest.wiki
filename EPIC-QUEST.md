@@ -114,7 +114,51 @@ Al jugador se le ofrecen estos hacks que supondran un cambio en la siguiente ses
 
 ### Funcionalidad del juego:😉
 
+Para poder entender el código de este programa de la forma más óptima, es necesario hacer una división dentro de este apartado entre las funcionalidades que conforman el núcleo de este, y las _"periféricas"_, es decir, aquellas que son externas al **main** o que son utilizadas sin ningún tipo de conexión con el resto. 
+#### Funciones internas:
+Justo en el inicio del código, tras la declaración de las librerías utilizadas, se encuentra una estructura, que es la encargada del almacenaje de las respuestas de cada una de las historias. 
 
+`struct respuesta{`
+`char nresp1[N],nresp2[N],nresp3[N],nresp4[N],nresp5[N],nresp6[N],nresp7[N],nresp8[N],nresp9[N],nresp10[N];`
+`};` 
+
+Esta será utilizada en la sección de la impresión de las partes de la historia y y de la comprobación de las respuestas, de la forma:
+
+```
+
+if(strcmp(respu,respuestas[difi-1].nresp1)==0){ //Comparamos la respuesta introducida con la respuesta correcta de un vector estructuras
+ 	    	
+     caraacierto(); //Dibujamos una cara curiosa
+ 	    	
+     i=1; //Si se cumple lo anterior se termina la parte
+        
+} else{ //Si la respuesta intrudicuda es incorrecta se ejecuta el else
+ 	    	
+     carafallo(); //Dibujamos una cara curiosa triste
+ 	    	
+     printf("Vuelva a introducir otra respuesta o introduzca 'tienda' para comprar la solución la cual le cuesta 2 monedas:\n");
+ 	    	
+     vidas--; //Se le quita una vida
+ 	    	
+     fflush(stdin); //Borramos el buffer de entrada
+ 	    	
+     gets(respu);
+
+```
+
+Donde la función _strcmp_ comprueba la similitud entre la respuesta dada por el usuario y la guardada en esta estructura.
+
+A continuación, dentro ya del _Main_ se engloban todas las funcionalidades en el interior de un bucle que finalizará cuando el usuario introduzca la palabra _no_ al finalizar la historia pertinente:
+
+```
+
+do{
+
+} while(fin==0);//bucle que ejecuta todo el programa hasta que queramos terminarlo
+
+```
+
+Dentro de la sección de las preguntas, se utilizaron funciones 
 
 **Diagrama de flujo:**
 
