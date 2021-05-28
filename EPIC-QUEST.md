@@ -11,7 +11,7 @@
 ![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/logo.png)
 
 ### ¿En que consiste?😲
-EPICQUEST, es un juego de rol-didáctico estilo Lrofesor-Layton en el que el usuario comienza una historia, y mediante sus conocimientos matemáticos e ingenio deberá resolver una serie de preguntas para poder superar el juego o perecer en el intento. (Le adevertimos que no lo ponemos fácil)
+EPICQUEST, es un juego de rol-didáctico estilo Profesor-Layton en el que el usuario comienza una historia, y mediante sus conocimientos matemáticos e ingenio deberá resolver una serie de preguntas para poder superar el juego o perecer en el intento. (Le advertimos que no lo ponemos fácil)
 
 ***
 ### Introducción:🧐
@@ -28,17 +28,17 @@ Este es un programa cuya principal funcionalidad es contar una historia (a elecc
 
 ### Descripción del juego:😁
 
-Una vez el usuario inicia el juego le aparecerá un menú en el que se le presenta el titulo del juego donde además aparece un texto dando indicaciones para poder disfrutar mas de la experiencia de juego.
+Una vez el usuario inicia el juego le aparecerá un menú en el que se le presenta el título del juego donde además aparece un texto dando indicaciones para poder disfrutar más de la experiencia de juego.
 
 ![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Captura_inicio.png)
 
-Al usuario se le pedirá pulsar la tecla "enter" para avanzar en el menú, poco después se le pedirá su nombre (El cual llevara su personaje) , lo que esto dará paso a una ventana donde saldrán muchos tipos de personajes variados en el que el usuario deberá elegir el que más le convenga , apetezca , o se sienta identificado , esto es a elección del usuario.
+Al usuario se le pedirá pulsar la tecla "enter" para avanzar en el menú, poco después se le pedirá su nombre (El cual llevará su personaje), lo cual dará paso a una ventana donde saldrán muchos tipos de personajes variados donde el usuario deberá elegir el que más le convenga, apetezca, o se sienta identificado, esto es a elección del usuario.
 
 ![](https://github.com/aigora/twIQ_2021epic_quest/blob/master/Images/Captura_Personajes.png)
 
-Antes de poder comenzar la historia al jugador se le dará la opción de leer o no las instrucciones, si selecciona si se le abrirá una ventana con las instrucciones la cual dice asi.
+Antes de poder comenzar la historia, al jugador se le dará la opción de leer o no las instrucciones, si selecciona **sí** se le abrirá una ventana con las instrucciones la cual dice así.
 
-     Las intrucciones y normas son básicas:
+     Las instrucciones y normas son básicas:
 
       -El jugador ha de ir resolviendo una serie de preguntas para avanzar en la historia.
 
@@ -49,16 +49,16 @@ Antes de poder comenzar la historia al jugador se le dará la opción de leer o 
       -No esta permitido hacer trampas, el jugador obtendrá un fichero con sus estadísticas durante el juego.
 
 
-Ahora al jugador se le pedirá elegir una de las dos historias lo que implica que el usuario podrá elegir una de las dos aventuras las cuales tienen una trama y pruebas, diferentes además de que el jugador participara con menos vidas y menos monedas (las monedas son un beneficio que se le ofrece al jugador para así saltarse pruebas en las que esta atascado) en la segunda historia lo que hace que esta sea mas difícil.
+Ahora al jugador se le pedirá elegir una de las dos historias lo que implica que el usuario podrá elegir una de las dos aventuras, las cuales tienen una trama y pruebas diferentes, además de que el jugador participara con menos vidas y menos monedas (las monedas son un beneficio que se le ofrece al jugador para así saltarse pruebas en las que esta atascado) en la segunda historia lo que hace que esta sea mas difícil.
 
 ![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Captura_Eleccion_Historia.png)
 
-A continuación al jugador le aparecerá una breve introducción dando así paso al prologo lo que inicia la trama y el juego (en este caso hemos elegido la historia nuero 1)
+A continuación al jugador le aparecerá una breve introducción dando así paso al prologo lo que inicia la trama y el juego (en este caso hemos elegido la historia numero 1)
 
 
 ![](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Captura_prologo.png)
 
-Al jugador se le pedirá pulsar la tecla "enter" para iniciar la primera prueba, antes de cada prueba siempre va a haber un texto continuando la historia e introdeujendo también la prueba dada
+Al jugador se le pedirá pulsar la tecla "enter" para iniciar la primera prueba, antes de cada prueba siempre va a haber un texto continuando la historia e introduciendo también la prueba dada.
 
 
 
@@ -82,27 +82,27 @@ Si se responde una respuesta de forma correcta aparecerá un mensaje que dice "L
 
 IMAGEN PUEBA 1 DE EDU SUPERADA
 
-El jugador continuara superando las pruebas mientras que la historia avanza y si consigue superar todas las pruebas teniendo alguna vida restante se le presentara el final del juego, donde se le felicita por conseguir completar la historia. Despues de esto al jugador se le ofrecera jugar de nuevo y si este dice que "no" el juego acabara , pero si responde "si" se le permitira la opcion de poder tener un ventaja extra en cualquiera de la historia que desee jugar.
+El jugador continuara superando las pruebas mientras que la historia avanza y si consigue superar todas las pruebas teniendo alguna vida restante se le presentara el final del juego, donde se le felicita por conseguir completar la historia. Después de esto al jugador se le ofrecerá jugar de nuevo y si este dice que "no" el juego acabara , pero si responde "si" se le permitirá la opción de poder tener un ventaja extra en cualquiera de la historia que desee jugar.
 
 IMAGEN HACKS
 
-Al jugador se le ofrecen estos hacks que supondran un cambio en la siguiente sesion de juego.
+Al jugador se le ofrecen estos hacks que supondrán un cambio en la siguiente sesión de juego.
 
 -Hack de inmortalidad
 
-     Se le permitira al jugador tener vidas y monedas infinitas
+     Se le permitirá al jugador tener vidas y monedas infinitas
 
 -Hack para saltarse alguna parte
 
-     Como bien dice el nombre se le permitira al jugador saltarse las partes que el desee
+     Como bien dice el nombre se le permitirá al jugador saltarse las partes que el desee
 
 -Ambos hacks
 
      Este hack permite al jugador tener tanto el hack para saltarse partes como el de las vidas y monedas infinitas
 
--Ningun hack
+-Ningún hack
 
-     Si se selecciona esta opcion se le felicitara al jugador por volver a iniciar el juegos sin disponer de ninguna ventaja extra
+     Si se selecciona esta opción se le felicitara al jugador por volver a iniciar el juegos sin disponer de ninguna ventaja extra
 
 
 
@@ -157,14 +157,106 @@ do{
 
 ```
 
-Dentro de la sección de las preguntas, se utilizaron funciones 
+Dentro de la sección de las preguntas, se utilizaron funciones de menor categoría como las de impresión de caras:
+
+```
+
+if(strcmp(respu,respuestas[difi-1].nresp1)==0){ //Comparamos la respuesta introducida con la respuesta correcta de un vector estructuras
+ 	    	caraacierto(); //Dibujamos una cara curiosa
+ 	    	i=1; //Si se cumple lo anterior se termina la parte
+        } else{ //Si la respuesta intrudicuda es incorrecta se ejecuta el else
+ 	    	carafallo();
+
+```
+
+Y otras funciones de menor categoría como las de monedas, vidas o clases:
+
+```
+
+moneda(monedas); //Se imprimen las monedas
+vida(vidas); //Se imprimen las vidas
+
+```
+
+Además de estas, se utilizaron funciones de mayor complejidad como la de hacks, donde se podrán elegir mediante un switch-case el tipo y la cantidad de estos:
+
+
+```
+
+while (h==0){
+		 			hack();
+		 			scanf("%d",&hacks); //Se le pregunta que hack quiere elegir o si prefiere continuar sin ellos
+		 			switch (hacks){
+		 				case 0://Hack de vidas y monedas infinitas
+		 					monedas=1000;
+		 					vidas=1000;
+		 					printf("Hack activado, pulse enter\n");
+		 					fflush(stdin);
+		 					gets(espacios);
+		 					h=2;
+		 					break;
+		 				case 1://Hack para poder saltarse partes
+		 					    printf("¿Cuántas partes quiere saltar?\n");
+                			    scanf("%d",&sal); //Se pregunta cuantas partes se quiere saltar
+                			    for (i=0;i<sal;i++){//bucle que para preguntar las n partes saltadas
+		 		     			printf("Introzuca un numero: (comenzando la primera parte por 1=pregunta 1)\n");
+		 		     			scanf("%d",&saltar);
+		 		     			partes[saltar-1]=1;//la  parte saltada se cambia para que no se cumpla la condición para que se realice 
+				 			}
+				 			h=1;
+                            break;
+		    			case 2://Hack para tener vidas y monedas infinitas y tambien poder saltarse partes
+		    				 monedas=1000;
+		 					 vidas=1000;
+		 					 printf("¿Cuántas partes quiere saltar?\n");
+                			 scanf("%d",&sal); //Se pregunta cuantas partes se quiere saltar
+                			 for (i=0;i<sal;i++){
+		 		     			printf("Introzuca un número: (comenzando la primera parte por 1=pregunta 1)\n");
+		 		     			scanf("%d",&saltar);
+		 		     			partes[saltar-1]=1;
+				 			 }
+				 			 h=2;
+				 			 break;
+		    			case 3://Si se escoge la opcion 3 la cual se presenta como "Ninguno" entonces se le felicitara al jugador por no  elegir ningun hack
+		   	     			printf("Gracias por no usar hacks :D .\n");
+		   	     			h=1;
+		   	     			break;
+					}
+
+```
+
+Otra de estas funciones más complejas sería la de estadísticas, que creará y guardará en un fichero las estadísticas de los distintos usuarios que utilicen ese programa y logren pasárselo al menos una vez:
+
+
+`estadisticas(nombre,10,personaje,10,vidas,monedas); //Estadisticas de partida concreta de jugador especifico`
+
+Existen también dentro del programa algunas pequeñas funciones distribuidas en diversas secciones como la de limpiar pantalla o las de cambiar colores:
+
+`system("cls"); //Limpiar pantalla`
+
+
+`system ("color 89"); //Cambio de color del fondo`
+
+
+En la sección de los ficheros, se ha implementado una serie de funcionalidades que permiten leer fragmentos de la historia:
+
+
+```
+
+for(i=0;i<tamanoparte[part];i++){//Imprimimos todos los caracteres que tiene el prólogo
+			printf("%c",historia[i]);
+		}
+
+```
+
+
 
 **Diagrama de flujo:**
 
 
 ![Diagrama de flujo EPIC GUEST](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Diagrama%20de%20flujo.png)
 
-En el diagrama de flujo, se explica el funcionmiento del juego de manera sencilla, primero se se imprime el inicio del juego (funcionalidad básica, pedir datos iniciales), a continuación se imprimen unas normas e intrucciones si se quiere, más adelante comienza el juego, es decir a imprimirse las partes de la historia con su correspondiente pregunta,si está es acertada continua el juego pasando a la siguiente pregunta, sino se rle imponen al jugardor una serie de pensalizaciones,  hasta que no introduzca una respuesta correcta o compre esta y así hasta n preguntas (depende de la historia escogida). Tras superar las n preguntas, se pregunta al usuario si quiere volver a jugar o terminar el programa. Si el usuario responde si (volver a  jugar), le otorgamos la opción de activar o no unos hacks.
+En el diagrama de flujo, se explica el funcionamiento del juego de manera sencilla, primero se se imprime el inicio del juego (funcionalidad básica, pedir datos iniciales), a continuación se imprimen unas normas e instrucciones si se quiere, más adelante comienza el juego, es decir a imprimirse las partes de la historia con su correspondiente pregunta, si esta es acertada continua el juego pasando a la siguiente pregunta, sino se le imponen al jugador una serie de penalizaciones,  hasta que no introduzca una respuesta correcta o compre esta y así hasta n preguntas (depende de la historia escogida). Tras superar las n preguntas, se pregunta al usuario si quiere volver a jugar o terminar el programa. Si el usuario responde si (volver a  jugar), le otorgamos la opción de activar o no unos hacks.
 
 
 ⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁⨂⨁
