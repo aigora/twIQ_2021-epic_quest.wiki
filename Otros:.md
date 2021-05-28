@@ -3,7 +3,7 @@
 * ###  Video del funcionamiento:
 
 
-* ### Otras ideas de programa que tuvimos antes de hacer Epic Quest:
+* ### Otras ideas del programa que tuvimos antes de hacer Epic Quest:
 
 > Un programa estilo calculadora de estadística.
 
@@ -21,6 +21,8 @@
 
 
 * ### Intentos de funcionalidades fallidos:
+
+> Intentamos meter la impresión de las historias y las preguntas en una función (cada pregunta era diferente al estar metidas en un vector estructura, con un swhich case, lo podiamos haber conseguido pero el grupo decidió centrarse en otras funcionalidades). 
 
 > Creación de una tercera historia (falta de tiempo e imaginación).
 
