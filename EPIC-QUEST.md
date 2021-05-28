@@ -11,6 +11,12 @@
 ### ¿En que consiste?
 EPIC QUEST, es un juego de rol-didáctico estilo Lrofesor-Layton en el que el usuario comienza una historia, y mediante sus conocimientos matemáticos e ingenio deberá resolver una serie de preguntas para poder superar el juego o perecer en el intento. (Le adevertimos que no lo ponemos fácil)
 
+## Introducción.
+
+**Epic Quest** surgió debido a la unión de diversos gustos acerca de los videojuegos que más nos habían influenciado a los _developers_ durante nuestra vida, y en especial nuestra infancia. Este proyecto tiene su inicio a principios del segundo semestre de la carrera universitaria, pero únicamente como idea, ya que se trataba de un trabajo para la asignatura de **Informática** y apenas se nos habían empezado a mostrar el lenguaje de programación en el que se encuentra escrito el programa, **C**.
+En un principio no sabíamos de qué manera orientar esa idea primigenia, ya que las propuestas eran abundantes y muy diversas, desde un programa más práctico que sirviera para la realización de gran variedad de operaciones estadísticas (o uno relacionado con nuestro campo de estudio principal, la química), hasta juegos de gran capacidad de interacción por parte del usuario, más dinámicos y de menor complejidad argumental y estructural. Pero, tras días de análisis y debate, surgió una idea final, que en su gran mayoría sería la que llevaríamos a cabo en nuestro proyecto, es decir, un **juego lógico-narrativo**, el cual se procede a detallar a continuación.
+### El juego como sistema.
+Este es un programa cuya principal funcionalidad es contar una historia (a elección del usuario) mientras va imponiendo al jugador pequeñas pruebas lógicas durante su avance. Para que esto fuera posible, se han utilizado diversas funcionalidades, tales como gran cantidad de **bucles** para la repetición sistemática de procesos de control como la detección de errores por parte del usuario, entre muchos otros; **estructuras** para la mejor distribución de distintos apartados del programa en pequeños grupos, como pueden ser las respuestas correspondientes a cada pregunta de cada historia; una cantidad considerable de **funciones** con la intención de simplificar ciertos subprocesos muy repetitivos como el sistema de monedas o el de vidas entre otros; y finalmente, la utilización de un sistema de lectura y escritura de **ficheros** con el fin de almacenar grandes cantidades de información requeridas en el programa, siendo un claro ejemplo las historias.
 
 ### FUNCIONAMENTO DEL JUEGO
 
