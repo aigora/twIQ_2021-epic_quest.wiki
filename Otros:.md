@@ -1,7 +1,7 @@
 ##  Otros:
 
 * ###  Video del funcionamiento:
-[Pinchar aquí](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Video%20de%20ejemplo.mp4)
+[Pinchar aquí](https://github.com/aigora/twIQ_2021-epic_quest/blob/master/Images/Video%20ejemplo.mp4)
 
 * ### Otras ideas del programa que tuvimos antes de hacer Epic Quest:
 
