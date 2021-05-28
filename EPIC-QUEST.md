@@ -101,7 +101,7 @@ Este hack le permite al jugador tanto saltarse las pruebas que el desee como ten
 
 -También se le ofrece al jugador el jugar sin ningún hack.
 
-Si se elige esta opción se felicitará al usuario por jugar honestamente.
+``Si se elige esta opción se felicitará al usuario por jugar honestamente.
 
 
 
