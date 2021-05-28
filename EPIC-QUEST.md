@@ -37,9 +37,13 @@ IMAGEN PERSONAJES
 Antes de poder comenzar la historia al jugador se le dará la opción de leer o no las instrucciones, si selecciona si se le abrirá una ventana con las instrucciones la cual dice asi.
 
 Las intrucciones y normas son básicas:
+
  -El jugador ha de ir resolviendo una serie de preguntas para avanzar en la historia.
+
  -Se comienza con determinada vida y monedas, según el nivel de dificultad escogido.
+
  -Las monedas se pueden utilizar para comprar las soluciones a los acertijos,etc.
+
  -No esta permitido hacer trampas, el jugador obtendrá un fichero con sus estadísticas durante el juego.
 
 
