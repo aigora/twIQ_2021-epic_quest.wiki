@@ -57,6 +57,13 @@ IMAGEN INTRODUCCION
 
 IMAGEN PROLOGO
 
+Al jugador se le pedirá pulsar la tecla "enter" para iniciar la primera prueba, antes de cada prueba siempre va a haber un texto continuando la historia e introdeujendo también la prueba dada
+
+IMAGEN PRIMERA PRUEBA (EDU)
+
+
+
+
 
 
 
